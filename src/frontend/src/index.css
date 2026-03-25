@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Navy blue + warm gray palette — light mode */
+    /* Raw L C H values — no oklch() wrapper — used as oklch(var(--token) / alpha) */
+    --background: 0.98 0.005 240;
+    --foreground: 0.18 0.03 240;
+
+    --card: 1 0 0;
+    --card-foreground: 0.18 0.03 240;
+
+    --popover: 1 0 0;
+    --popover-foreground: 0.18 0.03 240;
+
+    --primary: 0.35 0.12 240;
+    --primary-foreground: 0.98 0.005 240;
+
+    --secondary: 0.92 0.01 240;
+    --secondary-foreground: 0.25 0.05 240;
+
+    --muted: 0.94 0.008 240;
+    --muted-foreground: 0.52 0.02 240;
+
+    --accent: 0.88 0.04 240;
+    --accent-foreground: 0.25 0.08 240;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.98 0.005 25;
+
+    --border: 0.88 0.01 240;
+    --input: 0.88 0.01 240;
+    --ring: 0.35 0.12 240;
+
+    --warning: 0.65 0.18 60;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 0.13 0.025 240;
+    --foreground: 0.93 0.01 240;
+
+    --card: 0.18 0.025 240;
+    --card-foreground: 0.93 0.01 240;
+
+    --popover: 0.18 0.025 240;
+    --popover-foreground: 0.93 0.01 240;
+
+    --primary: 0.65 0.12 240;
+    --primary-foreground: 0.13 0.025 240;
+
+    --secondary: 0.25 0.03 240;
+    --secondary-foreground: 0.88 0.01 240;
+
+    --muted: 0.22 0.025 240;
+    --muted-foreground: 0.62 0.02 240;
+
+    --accent: 0.28 0.05 240;
+    --accent-foreground: 0.88 0.01 240;
+
+    --destructive: 0.6 0.22 25;
+    --destructive-foreground: 0.98 0.005 25;
+
+    --border: 0.28 0.025 240;
+    --input: 0.28 0.025 240;
+    --ring: 0.65 0.12 240;
+
+    --warning: 0.72 0.18 60;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
